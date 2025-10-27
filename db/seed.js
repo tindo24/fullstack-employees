@@ -10,7 +10,7 @@ console.log("🌱 Database seeded.");
 async function seedEmployees() {
   // TODO
   // get a list of employees
-  for (let i = 0; 1 < 10; i++) {
+  for (let i = 0; i < 10; i++) {
     // create employee variable
     const employee = {
       name: faker.book.title(),
